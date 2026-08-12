@@ -1,0 +1,6 @@
+@CliniqueAPI_HostAddress = http://localhost:5177
+
+GET {{CliniqueAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
